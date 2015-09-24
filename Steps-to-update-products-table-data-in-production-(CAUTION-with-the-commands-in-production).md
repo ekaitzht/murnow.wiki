@@ -1,12 +1,10 @@
 NOTES:
-# IF YOU HAVE ANY PROBLEM RECOVER YOUR LAST BACKUP WITH THIS heroku pg:backups restore  b007 DATABASE_URL -a murnow-production --confirm murnow-production
-#staging database
+IF YOU HAVE ANY PROBLEM RECOVER YOUR LAST BACKUP WITH THIS heroku pg:backups restore  b007 DATABASE_URL -a murnow-production --confirm murnow-production
 
 
 MIGRATION FROM PRODUCTION-> STAGING-> UPDATE-> LOCAL-> PRODUCTION
 
 
-1. First phase
 heroku pg:backups capture --app murnow-staging-app
 heroku pg:copy  murnow-production::red  murnow-staging-app::maroon --confirm murnow-staging-app
 heroku restart -a murnow-staging-app
