@@ -1,6 +1,6 @@
 We should refresh materalized top_reviews: REFRESH MATERIALIZED VIEW top_reviews;
 
-
+ DROP MATERIALIZED VIEW top_reviews;
  CREATE MATERIALIZED VIEW top_reviews AS SELECT users.username, users.id AS user_id,
        users.hash_url_image, 
        reviews.body,
@@ -12,7 +12,8 @@ We should refresh materalized top_reviews: REFRESH MATERIALIZED VIEW top_reviews
    max_votes_user.number_votes AS votes,
        products.product_name,
        products.brand_name,
-       products.id AS product_id       
+       products.id AS product_id,
+       products.hash_url_image AS hash_image_product
 FROM   ( 
                 SELECT   Count(*) AS number_reviews, 
                          product_id 
@@ -47,4 +48,5 @@ AND    max_votes_user.user_id = users.id
 AND    reviews.id = max_votes_user.review_id 
 AND    products.id = reviews.product_id
 ORDER BY votes DESC
+LIMIT 4
 ;
