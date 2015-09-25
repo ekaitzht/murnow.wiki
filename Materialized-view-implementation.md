@@ -1,7 +1,7 @@
 We should refresh materalized top_reviews: REFRESH MATERIALIZED VIEW top_reviews;
 
 
-CREATE MATERIALIZED VIEW top_reviews AS SELECT users.username, users.id AS user_id,
+ CREATE MATERIALIZED VIEW top_reviews AS SELECT users.username, users.id AS user_id,
        users.hash_url_image, 
        reviews.body,
        reviews.stars, 
@@ -38,11 +38,13 @@ FROM   (
                                                               GROUP BY r.product_id, 
                                                                        v.review_id, 
                                                                        r.user_id 
-                                                                       ORDER BY product_id, number_votes DESC) AS number_votes_per_user) AS aux) AS max_votes_user,
+                                                               ) AS number_votes_per_user) AS aux) AS max_votes_user,
        users, 
        reviews, 
        products 
 WHERE  most_famous_products.product_id = max_votes_user.product_id 
 AND    max_votes_user.user_id = users.id 
 AND    reviews.id = max_votes_user.review_id 
-AND    products.id = reviews.product_id;
+AND    products.id = reviews.product_id
+ORDER BY votes DESC
+;
