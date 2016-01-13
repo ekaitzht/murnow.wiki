@@ -2,12 +2,12 @@ We should refresh materalized top_reviews:
 REFRESH MATERIALIZED VIEW top_reviews;
 
  DROP MATERIALIZED VIEW top_reviews;
-CREATE MATERIALIZED VIEW top_reviews AS SELECT  *
+CREATE MATERIALIZED VIEW top_reviews AS SELECT   * 
 FROM     ( 
                          SELECT DISTINCT 
                          ON ( 
                                                          r.username) r.* 
-                         FROM           ( 
+                         FROM            ( 
                                                 SELECT users.username, 
                                                        users.id AS user_id, 
                                                        users.hash_url_image, 
@@ -30,10 +30,10 @@ FROM     (
                                                                                                 SELECT   r.product_id,
                                                                                                          r.id,
                                                                                                          count(*) AS numvotes
-                                                                                                FROM     reviews r
+                                                                                                from     reviews r
                                                                                                 JOIN     votes v
                                                                                                 ON       r.id = v.review_id
-                                                                                                WHERE v.is_liked = true
+                                                                                                WHERE    v.is_liked = true
                                                                                                 GROUP BY r.product_id,
                                                                                                          r.id ) rv,
                                                                                        reviews 
@@ -43,9 +43,7 @@ FROM     (
                                                        ( 
                                                                 SELECT   count(*) AS number_reviews,
                                                                          product_id 
-                                                                FROM     reviews, 
-                                                                         votes 
-                                                                WHERE    reviews.id = votes.review_id AND votes.is_liked = true
+                                                                FROM     reviews
                                                                 GROUP BY product_id 
                                                                 ORDER BY number_reviews ) most_famous_products,
                                                        reviews, 
@@ -54,7 +52,7 @@ FROM     (
                                                 WHERE  max_votes_per_product.product_id = most_famous_products.product_id
                                                 AND    max_votes_per_product.id = reviews.id 
                                                 AND    reviews.product_id = products.id 
-                                                AND    users.id = reviews.user_id) r
+                                                AND    users.id = reviews.user_id) r 
                          ORDER BY        r.username, 
                                          r.votes DESC) r2 
 ORDER BY votes DESC limit 4;
