@@ -3,4 +3,5 @@ No parallel circles http://www.inspectlet.com/dashboard/watchsession/1716090638/
 Ugly profile in iphone version http://www.inspectlet.com/dashboard/watchsession/1716090638/730682898?pn=9
 Showing strange overlay in top list http://www.inspectlet.com/dashboard/watchsession/1716090638/730682898?pn=35 page35-34
 Improve send review with time loader or giving feedback in the button like "sending..."
+Dialog add review is not using the entire height and we can see the page behind.
 Add call to action to start to do reviews;
