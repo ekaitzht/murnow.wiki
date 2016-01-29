@@ -6,3 +6,4 @@ Design to flat http://www.inspectlet.com/dashboard/watchsession/1716090638/91859
 Improve send review with time loader or giving feedback in the button like "sending..."
 Dialog add review is not using the entire height and we can see the page behind.
 Add call to action to start to do reviews;
+Add page top reviews with more reviews to scroll.
