@@ -1,4 +1,7 @@
 UI problems http://www.inspectlet.com/dashboard/watchsession/1716090638/3246184537?pn=8
+UI problems in percent with Chrome 42.0.2311.111 on Android
+Screen Size: 320 × 488
+
 No parallel circles http://www.inspectlet.com/dashboard/watchsession/1716090638/2501049800?pn=15
 Ugly profile in iphone version http://www.inspectlet.com/dashboard/watchsession/1716090638/730682898?pn=9
 Showing strange overlay in top list http://www.inspectlet.com/dashboard/watchsession/1716090638/730682898?pn=35 page35-34
