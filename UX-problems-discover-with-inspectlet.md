@@ -6,7 +6,8 @@ No parallel circles http://www.inspectlet.com/dashboard/watchsession/1716090638/
 Ugly profile in iphone version http://www.inspectlet.com/dashboard/watchsession/1716090638/730682898?pn=9
 Showing strange overlay in top list http://www.inspectlet.com/dashboard/watchsession/1716090638/730682898?pn=35 page35-34
 Design to flat http://www.inspectlet.com/dashboard/watchsession/1716090638/918595991?pn=3
-Improve send review with time loader or giving feedback in the button like "sending..."
+Add background adding image to frontend when user clicks save, as well is not showing when it saves the image in the top right corner in the menuVar.
+
 Dialog add review is not using the entire height and we can see the page behind.
 Add page top reviews with more reviews to scroll.
 
