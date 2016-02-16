@@ -9,7 +9,9 @@ Add page top reviews with more reviews to scroll.
 Users needs to scroll when is writing the review https://www.inspectlet.com/dashboard/captures/1716090638
 
 Orden:
-1- Showing strange overlay in top list http://www.inspectlet.com/dashboard/watchsession/1716090638/730682898?pn=35 page35-2- Design to flat & screwed percents in list products http://www.inspectlet.com/dashboard/watchsession/1716090638/918595991?pn=3
+1- Showing strange overlay in top list http://www.inspectlet.com/dashboard/watchsession/1716090638/730682898?pn=35 page35
+
+2- Design to flat & screwed percents in list products http://www.inspectlet.com/dashboard/watchsession/1716090638/918595991?pn=3
 UI problems in percent with Chrome 42.0.2311.111 on Android
 Screen Size: 320 × 488
 
