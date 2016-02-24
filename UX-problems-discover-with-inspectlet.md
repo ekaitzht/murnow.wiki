@@ -18,3 +18,6 @@ No parallel circles http://www.inspectlet.com/dashboard/watchsession/1716090638/
 Ugly profile in iphone version http://www.inspectlet.com/dashboard/watchsession/1716090638/730682898?pn=9
 UI problems http://www.inspectlet.com/dashboard/watchsession/1716090638/3246184537?pn=8
 Anonymous image not showing following/followers.
+
+Arreglar placeholder en searchbox.
+Arreglar parpadeo blanco en lista de productos.
